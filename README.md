@@ -28,6 +28,12 @@ Compose-Datei liegen im Repository-Wurzelverzeichnis. Der C++-Quellcode unter
 Er ist nur für die Analyse und Generierungsskripte nötig; bei Bedarf mit
 `git submodule update --init original` herunterladen. Arcane benötigt ihn nicht.
 
+Der Spielcontainer verwendet das externe Docker-Netzwerk `proxy`. Dieses muss
+auf dem Docker-Host bereits existieren (bei Bedarf einmalig mit
+`docker network create proxy` anlegen). Den Nginx-Reverse-Proxy ebenfalls mit
+diesem Netzwerk verbinden und als Upstream `http://schiffbruch:8080` verwenden.
+Der interne Port ist immer `8080`, unabhängig von `HTTP_PORT`.
+
 ```sh
 docker compose up -d --build
 ```
