@@ -2,6 +2,12 @@
 
 Statischer HTML5-Canvas-Port des Originalprojekts [eXpl0it3r/Schiffbruch](https://github.com/eXpl0it3r/Schiffbruch). Die Spiellogik wurde Funktion für Funktion aus dem C++-Original übersetzt; Originalnamen, Konstanten, Abläufe, Texte, Grafiken und Sounds bleiben erhalten. Es gibt keine Framework- oder Build-Abhängigkeit.
 
+**Herkunft und Lizenz:** Das Originalspiel stammt von **Dirk Plate**, der zugrunde
+liegende C++-Port von **Lukas Dürrenberger (eXpl0it3r)**. Dieser veröffentlicht
+seinen Port unter **CC BY 4.0**. Die übernommenen Inhalte behalten diese Lizenz;
+siehe [Lizenz und Attribution](#lizenz-und-attribution) und [LICENSE](LICENSE).
+Dieser Webport entstand als Oneshot mit **Mistral 5 Flash**.
+
 ## Starten
 
 Voraussetzung sind Python 3 und ein aktueller Browser. Im Projektwurzelverzeichnis:
@@ -151,7 +157,10 @@ Die Implementierung ist abgeschlossen; die mit ❌ markierten Punkte sind Grenze
 
 ## Lizenz und Attribution
 
-Das Original steht unter **Creative Commons Attribution 4.0 International (CC BY 4.0)**:
+Das zugrunde liegende Projekt
+[eXpl0it3r/Schiffbruch](https://github.com/eXpl0it3r/Schiffbruch) steht laut
+seiner [README](https://github.com/eXpl0it3r/Schiffbruch#license) unter
+**Creative Commons Attribution 4.0 International (CC BY 4.0)**:
 
 - *Schiffbruch* von **Dirk Plate** (Originalspiel, 1999),
 - C++-Port von **Lukas Dürrenberger** (@eXpl0it3r),
@@ -159,7 +168,14 @@ Das Original steht unter **Creative Commons Attribution 4.0 International (CC BY
 
 Quellen: <https://github.com/eXpl0it3r/Schiffbruch> und <http://www.dplate.de/>  
 Lizenz: <https://creativecommons.org/licenses/by/4.0/>  
-Der vollständige Lizenztext liegt in [web/LICENSE](web/LICENSE) beziehungsweise `original/LICENSE`.
+Der vollständige, unverändert übernommene Lizenztext liegt in [LICENSE](LICENSE)
+und [web/LICENSE](web/LICENSE). Die Kopie unter `web/` wird auch im Docker-Image
+ausgeliefert. Im Original-Submodul liegt er zusätzlich unter `original/LICENSE`.
 
 Die Originalgrafiken, Sounds und Texte werden unverändert weiterverwendet. Der Webport ändert die technische Plattform (C++/DirectDraw/SFML → JavaScript/HTML5 Canvas/Web APIs); diese Bearbeitung ist hiermit gemäß CC BY 4.0 gekennzeichnet.
+
+Bei der Weitergabe der übernommenen Inhalte sind die Urheber- und
+Lizenzhinweise sowie die Kennzeichnung der Bearbeitung beizubehalten.
+Die Veröffentlichung dieses Webports bedeutet keine Unterstützung oder
+Freigabe durch die ursprünglichen Autoren.
 
