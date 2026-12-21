@@ -7,6 +7,8 @@ liegende C++-Port von **Lukas Dürrenberger (eXpl0it3r)**. Dieser veröffentlich
 seinen Port unter **CC BY 4.0**. Die übernommenen Inhalte behalten diese Lizenz;
 siehe [Lizenz und Attribution](#lizenz-und-attribution) und [LICENSE](LICENSE).
 Dieser Webport entstand als Oneshot mit **Mistral 5 Flash**.
+Dirk Plates eigene [JavaScript-Neuauflage](https://github.com/dplate/schiffbruch-js)
+ist ebenfalls verfügbar und steht unter [MIT](https://github.com/dplate/schiffbruch-js/blob/main/LICENSE).
 
 ## Starten
 
@@ -156,6 +158,28 @@ Der Browsertest verwendet DevTools auf Port 9444, deaktiviert den Cache und legt
 Die Implementierung ist abgeschlossen; die mit ❌ markierten Punkte sind Grenzen der Verifikation, keine bewusst ausgelassenen Spielfunktionen. Insbesondere ersetzen die automatisierten Aktionsfolgen keinen mehrstündigen manuellen Spieldurchlauf. Browser-Autoplay, Fenster schließen und Gamma-/Farbdarstellung können zusätzlich vom jeweiligen Browser und Betriebssystem abhängen.
 
 ## Lizenz und Attribution
+
+### Originalspiel und weitere Fassungen
+
+| Fassung | Urheber und Quelle | Lizenzhinweis |
+|---|---|---|
+| Windows-Original *Schiffbruch* (1999) | **Dirk Plate**, [Originalseite mit Spiel und C++-SDK](https://www.dplate.de/games/schiffbruch) | Im dort verlinkten Windows-SDK wurde bei der Prüfung am 21.12.2026 keine separate Lizenzdatei gefunden. Die MIT-Lizenz der späteren JavaScript-Fassung wird hier nicht pauschal auf dieses Archiv übertragen. |
+| Eigene JavaScript-Neuauflage des Originalautors | **Dirk Plate**, [dplate/schiffbruch-js](https://github.com/dplate/schiffbruch-js), [im Browser spielen](https://schiffbruch.dplate.de/) | [MIT License, Copyright (c) 2026 Dirk Plate](https://github.com/dplate/schiffbruch-js/blob/main/LICENSE) |
+| Verwendeter C++-Port | **Lukas Dürrenberger (eXpl0it3r)**, [eXpl0it3r/Schiffbruch](https://github.com/eXpl0it3r/Schiffbruch), basierend auf Dirk Plates Original | [CC BY 4.0](https://github.com/eXpl0it3r/Schiffbruch/blob/master/LICENSE) |
+| Dieser Webport | Übertragung des C++-Ports auf JavaScript/HTML5 Canvas; als Oneshot mit **Mistral 5 Flash** entstanden | Die Hinweise und Lizenztexte der übernommenen Inhalte bleiben erhalten. |
+
+Die Herkunft dieses Projekts ist **Dirk Plates Windows-Original → C++-Port von
+eXpl0it3r → dieser Webport**. Dirk Plates eigene JavaScript-Neuauflage wird hier
+als weitere Fassung des Originalautors gewürdigt; sie ist nicht die verwendete
+Codebasis dieses Projekts. Seine [Originalseite](https://www.dplate.de/games/schiffbruch)
+beschreibt die Migration seines Spiels von C++ auf JavaScript im Jahr 2023.
+
+Zusätzlicher Credit: **Heiko Plate** für die Musik, wie in den
+[ursprünglichen Danksagungen](https://github.com/eXpl0it3r/Schiffbruch#special-thanks-to)
+genannt. Die dort aufgeführten weiteren Mitwirkenden und Danksagungen bleiben
+im [Original-README](original/README.md) erhalten (nach Abruf des Submoduls).
+
+### Lizenz der verwendeten Grundlage
 
 Das zugrunde liegende Projekt
 [eXpl0it3r/Schiffbruch](https://github.com/eXpl0it3r/Schiffbruch) steht laut
