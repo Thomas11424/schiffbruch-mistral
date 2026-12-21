@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Schiffbruch – Webport</title>
+    <link rel="icon" href="assets/images/Schiffbruch.ico" type="image/x-icon">
+    <style>
+        html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+        body { display: flex; align-items: center; justify-content: center; }
+        canvas {
+            width: min(100vw, calc(100vh * 16 / 9));
+            height: min(100vh, calc(100vw * 9 / 16));
+            image-rendering: pixelated;
+            cursor: none;
+        }
+        svg { position: absolute; width: 0; height: 0; pointer-events: none; }
+        #welcome {
+            position: fixed; inset: 0; z-index: 1; box-sizing: border-box;
+            overflow-y: auto; padding: max(24px, 8vh) 24px;
+            background: #101c20; color: #eee6d4;
+            font: 18px/1.6 system-ui, sans-serif;
+        }
+        #welcome[hidden] { display: none; }
+        .welcome-card { max-width: 640px; margin: 0 auto; }
+        #welcome h1 { margin: 0 0 16px; font-size: clamp(36px, 8vw, 56px); line-height: 1.2; }
+        #welcome a { color: #a9d8d0; text-underline-offset: 3px; }
+        #welcome button {
+            margin-top: 16px; padding: 14px 28px; border: 0; border-radius: 6px;
+            background: #ebcf8c; color: #172126; font: inherit; font-weight: 700;
+            cursor: pointer;
+        }
+        #welcome button:disabled { opacity: 0.65; cursor: wait; }
+        #welcome a:focus-visible, #welcome button:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
+        #start-error { color: #ffb9ab; }
+    </style>
+</head>
+<body>
+    <main id="welcome" aria-labelledby="welcome-title">
+        <div class="welcome-card">
+            <h1 id="welcome-title">Schiffbruch</h1>
+            <p>Ein Webport des Survival-Klassikers von <strong>Dirk Plate</strong> (1999).</p>
+            <p>Das Original findest du auf <a href="https://www.dplate.de/" target="_blank" rel="noopener noreferrer">Dirk Plates Website</a>.
+                Dieser Webport basiert auf dem <a href="https://github.com/eXpl0it3r/Schiffbruch" target="_blank" rel="noopener noreferrer">C++-Port von Lukas Dürrenberger (eXpl0it3r)</a>.</p>
+            <p><strong>Dieser Webport entstand als Oneshot mit Mistral 5 Flash.</strong></p>
+            <p>Grafiken, Sounds und Texte stammen aus dem Original.
+                Lizenz: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.
+                Die Bearbeitung überträgt das Spiel auf JavaScript und HTML5 Canvas.</p>
+            <button id="start-game" type="button">Spiel starten</button>
+            <p id="start-error" role="alert" hidden></p>
+            <noscript><p>Bitte JavaScript aktivieren, um das Spiel zu starten.</p></noscript>
+        </div>
+    </main>
+    <canvas id="game" width="1280" height="720" aria-label="Schiffbruch" tabindex="-1" hidden></canvas>
+    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <filter id="gammaFilter" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+                <feFuncR id="gammaR" type="linear" slope="1" intercept="0"/>
+                <feFuncG id="gammaG" type="linear" slope="1" intercept="0"/>
+                <feFuncB id="gammaB" type="linear" slope="1" intercept="0"/>
+            </feComponentTransfer>
+        </filter>
+    </svg>
+    <script src="js/constants.js"></script>
+    <script src="js/globals.js"></script>
+    <script src="js/strings.js"></script>
+    <script src="js/surface.js"></script>
+    <script src="js/sound.js"></script>
+    <script src="js/direct.js"></script>
+    <script src="js/routing.js"></script>
+    <script src="js/math.js"></script>
+    <script src="js/world.js"></script>
+    <script src="js/action.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/world_render.js"></script>
+    <script src="js/game_state.js"></script>
+    <script src="js/renderer_core.js"></script>
+    <script src="js/renderer_panel.js"></script>
+    <script src="js/renderer_views.js"></script>
+    <script src="js/application.js"></script>
+</body>
+</html>

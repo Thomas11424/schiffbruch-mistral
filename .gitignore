@@ -1,0 +1,26 @@
+# Lokale Konfiguration und Zugangsdaten
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+
+# Entwicklungsumgebung und Cache
+.idea/
+.vscode/
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Lokale Test- und Serverartefakte
+*.log
+*.pid
+tools/chrome-profile*/
+tools/*.png
+
+# Git-Metadaten des mitgelieferten Referenzprojekts
+original/.git/

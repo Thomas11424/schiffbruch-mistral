@@ -1,0 +1,22 @@
+services:
+  schiffbruch:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: schiffsbruch-mistral:local
+    pull_policy: build
+    restart: unless-stopped
+    ports:
+      - "${BIND_ADDRESS:-0.0.0.0}:${HTTP_PORT:-8080}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

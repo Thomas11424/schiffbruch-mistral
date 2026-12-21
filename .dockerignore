@@ -1,0 +1,7 @@
+# Nur die Laufzeitdateien gelangen in den Build-Kontext.
+**
+!Dockerfile
+!docker/
+!docker/nginx.conf
+!web/
+!web/**
